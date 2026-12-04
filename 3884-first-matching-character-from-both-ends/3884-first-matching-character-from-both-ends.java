@@ -6,10 +6,9 @@ class Solution {
         while(left<=right){
             if(c[left]==c[right]){
                 return left;
-            }else{
+            }
                 left++;
                 right--;
-            }
         }
         return -1;
     }
